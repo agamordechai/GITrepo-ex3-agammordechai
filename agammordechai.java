@@ -1,7 +1,11 @@
-public class Hello {
+public class agammordechai {
     public static void main(String[] args) {
         for (int i = 0; i <= 10; i++) {
-            System.out.println("agam mordechai");
+            if (i%2 == 0) {
+                System.out.println("first Agam!");
+            } else {
+                System.out.println("Then Mordechai!");
+            }
         }
     }
 }
